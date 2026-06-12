@@ -1,0 +1,222 @@
+.hero-content{
+    text-align: center;
+    height: 100vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;   
+    align-items: center; 
+}
+.hero-content img{
+    
+    border-radius: 50%;
+}
+.list-group{
+    flex-direction: row;
+    display: flex;
+    
+}
+.list-group li{
+    list-style: none;
+    
+}
+#wrapper{
+    background-image: url('./assets/bg-black.jpg');
+}
+#logo-nav img{
+    height: 40px;
+}
+.image-group{
+    display: flex;
+    align-items:center ;
+    justify-content: center;
+    height: 260px;
+}
+.card{
+    width: 100%;
+}
+#back-logo{
+    width: 100%;
+}
+#main-logo{
+    position: absolute;
+    z-index: 3;   
+}
+#red{
+    background-color: #E60200;
+}
+.card{
+    background-color: #101013;
+}
+.dark{
+    color: grey;
+}
+.blue{
+    color: aqua;
+    font-weight: 500;
+}
+
+.about-section{
+    background-color: #141518;
+    color: white;
+    padding-top: 200px;
+    padding-bottom: 100px;
+    padding-left: 50px;
+    padding-right: 50px;
+    background-image: url('./assets/lines.png');
+}
+.box{
+    background-color: #1B1C20;
+    padding-left: -10px;
+}
+.buy-section{
+    background-image: url('./assets/fox-bg.png');
+    
+}
+.icon-box{
+    background-color: rgba(142, 141, 141, 0.153);
+    width: 70px;
+    height: 70px;
+    display: flex;
+    justify-content: center;
+    text-align: center;
+}
+.icon-box img{
+    width: 50px;
+    height: 50px;
+}
+.text-grey{
+    color: grey;
+}
+.text-red{
+    color: #E60200;
+}
+.content{
+    width:800px; 
+}
+.roadmap-section{
+    background-color: #101013;
+    overflow-x: hidden;
+    padding-top: 100px;
+}
+.content ul{
+    padding-left:0 !important;
+    line-height: 1.9;
+}
+
+.down{
+ 
+    width: 290px;
+}
+.list-none {
+    list-style-type: none;
+}
+.up{
+    margin-top:100px ;
+    width: 100%;
+    
+   
+}
+.phase-up{
+    width: 300px;
+}
+@media (min-width:600px) {
+    .phase-up{
+        margin-left: 0;
+    }
+    
+}
+@media (min-width:900px) {
+    .phase-up{
+        margin-left: 300px;
+    }
+    
+}
+.down{
+    width: 100%;
+   
+}
+.phase-down{
+    width: 300px;
+}
+@media (min-width:600px) {
+    .phase-down{
+        margin-left: 0;
+        margin-top: 50px;
+    }
+    
+}
+@media (min-width:900px) {
+    .phase-down{
+        margin-right: 200px;
+        margin-top: -12px;
+    }
+    .down{
+         margin-left: 60px; 
+    }
+    
+}
+
+.logo-list{
+    background-color: #1B1C20;
+    border-radius: 0;
+    width: 100%;
+    margin: 0;
+}
+.social-section{
+    background-color: #101013;
+    width: 100%;
+}
+.box-social{
+    background-color: #22222280;
+    width: 130px;
+    height: 140px;
+}
+.logo-social{
+    background-color: #303030;
+    width: 66px;
+    
+}
+.social-section .row {
+    width: 100%;
+  
+}
+.info img{
+    height: 40px;
+}
+.pl-0{
+     padding-left:0 !important;
+}
+.quick-links{
+    line-height: 3;
+    width: 150px;
+
+}
+.links{
+    width: 300px;
+    margin-top: 30px;
+}
+@media (min-width:900px) {
+    .info{
+        margin-right: 160px;
+    }
+    
+}
+
+.form{
+    width: 360px;
+    
+}
+.form p{
+    width: 330px;
+}
+.my-input{
+    background-color: #1B1C20;
+    border: 1px rgba(255, 255, 255, 0.158) solid;
+}
+.my-input input::placeholder { 
+  color: white;
+  opacity: 1; 
+}
+.bg-red{
+    background-color: #E60200;
+}
